@@ -1,0 +1,16 @@
+Short Puzzle Guide:
+
+Puzzle 1: Lock-and-Key
+-You must obtain the key item before you may open a wooden door (brown).
+-You may obtain more than one key, which means you may store multiple keys to unlock multiple doors at once.
+-Explore the level to find keys!
+
+Puzzle 2: As Above So Below
+-There are a number of sconces in the upper floor of the first area. You must light certain ones to open the pathway up. 
+-The sconces you need to light up are indicated by the placement of the sconces on the first floor.
+----Their placement in the lower room corresponds to the one you need to activate in the upper floor.
+----The riddle is supposed to hint at the solution.
+
+Puzzle 3: Torch The Boxes (NOT IMPLEMENTED YET)
+-There is debris blocking the way forward.
+-Lighting the torches in the correct order will cause a chain reaction and burn the boxes, opening the way forward.
